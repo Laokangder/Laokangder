@@ -20,10 +20,5 @@
 ![Vue 3](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-## 📝 学习与构建原则
-- 先跑通最小可用版本（MVP），再做重构和打磨
-- 每次踩完一个坑，尽量留下一份能复现的笔记或小 Demo
-- 持续更新，少挖空坑
-
 ---
 *欢迎交流或提 Issue 👋*
