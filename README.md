@@ -10,7 +10,6 @@
 
 ## 🚀 公开项目
 - **[Schedule Hunter (日程猎人)](https://github.com/Laokangder/schedule-hunter)** — AIGC 驱动的全域日程管理应用（Python / Vue 3 / Capacitor / Java）
-- **[Dev Notes](https://github.com/Laokangder/dev-notes)** — 独立开发与全栈学习记录（Java / C++ / Python / Vue 3 / JS & DevLog）
 
 ## 🧰 常用技术栈
 
